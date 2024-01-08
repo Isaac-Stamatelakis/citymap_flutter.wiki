@@ -6,6 +6,12 @@ This is an app I was inspired to make while working my summer job at the City of
 * They can modify their daily check and daily driver sheet forms
 * They can view sites on the map from their assigned sites
 * They can change the completion status of a site
+### Map
+* Workers can click on waypoints to view completion status and information
+* Workers can toggle on/off waypoints by completion status and by if they are assigned
+### Area
+* Workers can view a list of the areas that their manager managers 
+* They can view any sites from within the areas
 # Feature Demos
 ## Task Fragment
 ### Assigned Sites:

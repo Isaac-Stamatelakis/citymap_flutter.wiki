@@ -16,8 +16,7 @@ This is an app I was inspired to make while working my summer job at the City of
 * If a user is a manager, they have access to the management page
 * They can add, edit and delete sites they manage
 * They can add, edit and delete areas they manage
-* As a strict constraint, workers may only belong to one worker group
-* They can manage their groups of workers by assigning/unassigning them sites and areas, setting the driver, and by adding/removing workers to the group
+* They can manage their groups of workers by assigning/unassigning them sites and areas, setting the driver, and by adding/removing workers to the group.
 * They can reset the tasks for all their worker groups which unassigns all sites, areas, and resets the driver sheet and daily sheet.
 * They can randomly sort their workers into worker groups of approximately even sizes
 * They can delete all their worker groups

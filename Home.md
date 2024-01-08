@@ -25,3 +25,5 @@ This is an app I was inspired to make while working my summer job at the City of
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/add_site.gif|alt=octocat]]
 ### Edit and Delete Sites
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/edit_delete_site.gif|alt=octocat]]
+### Add, Edit and Delete Areas
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/add_edit_delete_area.gif|alt=octocat]]

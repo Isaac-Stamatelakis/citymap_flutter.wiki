@@ -8,7 +8,7 @@ This is an app I was inspired to make while working my summer job at the City of
 * They can change the completion status of a site
 ## Feature Demos
 ## Task Fragment
-###Assigned Sites:
+### Assigned Sites:
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/assigned_site.gif|alt=octocat]]
-###Assigned Areas:
+### Assigned Areas:
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/assigned_area.gif|alt=octocat]]

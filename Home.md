@@ -9,6 +9,6 @@ This is an app I was inspired to make while working my summer job at the City of
 ## Feature Demos
 # Task Fragment
 Assigned Sites:
-[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/master/GIF/assigned_site.gif|alt=octocat]]
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/assigned_site.gif|alt=octocat]]
 Assigned Areas:
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/master/GIF/assigned_area.gif|alt=octocat]]

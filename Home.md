@@ -16,3 +16,12 @@ This is an app I was inspired to make while working my summer job at the City of
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/daily_sheet.gif|alt=octocat]]
 ### Driver Check Sheet:
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/driver_sheet.gif|alt=octocat]]
+## Map
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/map.gif|alt=octocat]]
+## Area
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/area_page.gif|alt=octocat]]
+## Management
+### Add Sites
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/add_site.gif|alt=octocat]]
+### Edit and Delete Sites
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/edit_delete_site.gif|alt=octocat]]

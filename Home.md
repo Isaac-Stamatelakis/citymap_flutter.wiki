@@ -42,3 +42,13 @@ This is an app I was inspired to make while working my summer job at the City of
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/edit_delete_site.gif|alt=octocat]]
 ### Add, Edit and Delete Areas
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/add_edit_delete_area.gif|alt=octocat]]
+### Edit Worker Groups
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/edit_worker_group.gif|alt=octocat]]
+### Add and Delete Worker Groups
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/add_delete_worker_group.gif|alt=octocat]]
+### Randomize Worker Groups
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/randomize_worker_groups.gif|alt=octocat]]
+### Reset Worker Groups
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/reset_worker_groups.gif|alt=octocat]]
+### Delete All Worker Groups
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/delete_all_worker_groups.gif|alt=octocat]]

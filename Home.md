@@ -12,3 +12,7 @@ This is an app I was inspired to make while working my summer job at the City of
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/assigned_site.gif|alt=octocat]]
 ### Assigned Areas:
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/assigned_area.gif|alt=octocat]]
+### Daily Check Sheet:
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/daily_sheet.gif|alt=octocat]]
+### Driver Check Sheet:
+[[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/driver_sheet.gif|alt=octocat]]

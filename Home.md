@@ -1,12 +1,12 @@
-## Welcome to the citymap_flutter wiki!
+# Welcome to the citymap_flutter wiki!
 This is an app I was inspired to make while working my summer job at the City of Edmonton. I believe use of this app, or a similar app, would save workers many hours each week, which they would otherwise spend looking through old paper maps.
-## Features
+# Features
 ### Task Fragment
 * Workers can view sites and areas which have been assigned to their worker group.
 * They can modify their daily check and daily driver sheet forms
 * They can view sites on the map from their assigned sites
 * They can change the completion status of a site
-## Feature Demos
+# Feature Demos
 ## Task Fragment
 ### Assigned Sites:
 [[https://github.com/Isaac-Stamatelakis/citymap_flutter/blob/main/GIF/assigned_site.gif|alt=octocat]]
